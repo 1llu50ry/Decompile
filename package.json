@@ -105,7 +105,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "acorn": "^8.19.0"
+    "acorn": "^8.19.2"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
